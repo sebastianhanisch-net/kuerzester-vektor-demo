@@ -1,0 +1,44 @@
+
+[t=4] 20 von 20 Instanzen (4 s)
+  gegeben  Median   200001.0 abgebrochen 4/4 Max 200001
+  groesse  Median   200001.0 abgebrochen 4/4 Max 200001
+  lll75    Median        5.0 abgebrochen 0/20 Max 7
+  lll99    Median        5.0 abgebrochen 0/20 Max 6
+  bkz10    Median        5.0 abgebrochen 0/20 Max 6
+
+[t=8] 20 von 20 Instanzen (7 s)
+  gegeben  Median   200001.0 abgebrochen 4/4 Max 200001
+  groesse  Median   200001.0 abgebrochen 4/4 Max 200001
+  lll75    Median       11.0 abgebrochen 0/20 Max 28
+  lll99    Median        9.0 abgebrochen 0/20 Max 19
+  bkz10    Median        9.0 abgebrochen 0/20 Max 19
+
+[t=16] 20 von 20 Instanzen (58 s)
+  gegeben  Median   200001.0 abgebrochen 4/4 Max 200001
+  groesse  Median   200001.0 abgebrochen 4/4 Max 200001
+  lll75    Median      218.5 abgebrochen 0/20 Max 787
+  lll99    Median      143.0 abgebrochen 0/20 Max 447
+  bkz10    Median      135.0 abgebrochen 0/20 Max 465
+
+[t=20] 12 von 12 Instanzen (98 s)
+  gegeben  Median   200001.0 abgebrochen 4/4 Max 200001
+  groesse  Median   200001.0 abgebrochen 4/4 Max 200001
+  lll75    Median     1726.0 abgebrochen 0/12 Max 3589
+  lll99    Median      664.5 abgebrochen 0/12 Max 2627
+  bkz10    Median      500.5 abgebrochen 0/12 Max 1782
+
+[t=24] 12 von 12 Instanzen (150 s)
+  gegeben  Median   200001.0 abgebrochen 4/4 Max 200001
+  groesse  Median   200001.0 abgebrochen 4/4 Max 200001
+  lll75    Median    16714.0 abgebrochen 0/12 Max 42874
+  lll99    Median     2503.0 abgebrochen 0/12 Max 4505
+  bkz10    Median     2002.0 abgebrochen 0/12 Max 3393
+
+[t=28] 8 von 8 Instanzen (187 s)
+  gegeben  Median   200001.0 abgebrochen 4/4 Max 200001
+  groesse  Median   200001.0 abgebrochen 4/4 Max 200001
+  lll75    Median   415622.5 abgebrochen 0/8 Max 810911
+  lll99    Median    28331.5 abgebrochen 0/8 Max 49873
+  bkz10    Median    16326.0 abgebrochen 0/8 Max 28955
+
+GESAMT: 184 Prüfungen, 0 Fehler (504 s)

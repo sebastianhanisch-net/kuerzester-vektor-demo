@@ -1,0 +1,48 @@
+
+[t=16] 12 Instanzen (4 s)
+  β= 2: Median Summe 175.0, Block-Median 0.0, FEST-Median 175.0, am Limit 0
+  β= 4: Median Summe 433.5, Block-Median 263.0, FEST-Median 167.0, am Limit 0
+  β= 8: Median Summe 1083.0, Block-Median 910.5, FEST-Median 168.0, am Limit 0
+  β=12: Median Summe 1341.5, Block-Median 1156.5, FEST-Median 168.0, am Limit 0
+  β=16: Median Summe 1714.0, Block-Median 1559.0, FEST-Median 168.0, am Limit 0
+  Gewinner je Instanz: ['2', '2', '2', '2', '2', '2', '2', '2', '2', '2', '2', '2']
+
+[t=20] 10 Instanzen (11 s)
+  β= 2: Median Summe 567.5, Block-Median 0.0, FEST-Median 567.5, am Limit 0
+  β= 4: Median Summe 822.0, Block-Median 429.0, FEST-Median 452.5, am Limit 0
+  β= 6: Median Summe 1231.0, Block-Median 791.5, FEST-Median 448.0, am Limit 0
+  β= 8: Median Summe 1708.0, Block-Median 1342.0, FEST-Median 456.5, am Limit 0
+  β=12: Median Summe 2579.5, Block-Median 2126.0, FEST-Median 448.0, am Limit 0
+  β=16: Median Summe 3786.5, Block-Median 3280.5, FEST-Median 455.0, am Limit 0
+  β=20: Median Summe 4945.5, Block-Median 4477.5, FEST-Median 455.0, am Limit 0
+  Gewinner je Instanz: ['2', '2', '2', '2', '2', '2', '2', '2', '2', '2']
+
+[t=24] 8 Instanzen (18 s)
+  β= 2: Median Summe 2201.5, Block-Median 0.0, FEST-Median 2201.5, am Limit 0
+  β= 4: Median Summe 2536.0, Block-Median 894.0, FEST-Median 1842.5, am Limit 0
+  β= 8: Median Summe 4690.5, Block-Median 2633.5, FEST-Median 1681.5, am Limit 0
+  β=12: Median Summe 5772.5, Block-Median 4249.5, FEST-Median 1708.5, am Limit 0
+  β=16: Median Summe 10587.0, Block-Median 8427.5, FEST-Median 1687.5, am Limit 0
+  β=20: Median Summe 15384.5, Block-Median 12313.0, FEST-Median 1687.5, am Limit 0
+  Gewinner je Instanz: ['2', '4', '4', '2', '2', '2', '2', '2']
+
+[t=28] 6 Instanzen (34 s)
+  β= 2: Median Summe 13830.5, Block-Median 0.0, FEST-Median 13830.5, am Limit 0
+  β= 4: Median Summe 12597.5, Block-Median 1032.5, FEST-Median 11554.5, am Limit 0
+  β= 8: Median Summe 14511.5, Block-Median 4746.0, FEST-Median 11049.0, am Limit 0
+  β=12: Median Summe 18060.5, Block-Median 7542.0, FEST-Median 11415.0, am Limit 0
+  β=16: Median Summe 25724.5, Block-Median 15241.5, FEST-Median 11729.0, am Limit 0
+  β=20: Median Summe 36300.0, Block-Median 28919.5, FEST-Median 11529.0, am Limit 0
+  β=24: Median Summe 62913.0, Block-Median 51256.0, FEST-Median 11690.5, am Limit 0
+  Gewinner je Instanz: ['4', '2', '4', '4', '4', '4']
+
+[t=32] 4 Instanzen (46 s)
+  β= 2: Median Summe 134008.5, Block-Median 0.0, FEST-Median 134008.5, am Limit 0
+  β= 4: Median Summe 106419.0, Block-Median 1332.5, FEST-Median 105086.5, am Limit 0
+  β= 8: Median Summe 90495.5, Block-Median 4976.0, FEST-Median 85404.5, am Limit 0
+  β=12: Median Summe 81089.0, Block-Median 12092.5, FEST-Median 68996.5, am Limit 0
+  β=16: Median Summe 97909.5, Block-Median 20026.5, FEST-Median 72987.5, am Limit 0
+  β=24: Median Summe 185834.0, Block-Median 114156.0, FEST-Median 74682.5, am Limit 0
+  Gewinner je Instanz: ['8', '8', '8', '12']
+
+GESAMT: 80 Prüfungen, 0 Fehler (112 s)

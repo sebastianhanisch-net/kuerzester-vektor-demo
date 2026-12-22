@@ -1,0 +1,58 @@
+{
+ "fest": {
+  "2": {
+   "gegeben": 1583,
+   "gegeben_abgebrochen": false,
+   "groesse": 1583,
+   "lam2": 5,
+   "lll99": 36,
+   "schaetzung": 3.956481080941904e-06
+  },
+  "3": {
+   "gegeben": 12651,
+   "gegeben_abgebrochen": false,
+   "groesse": 12651,
+   "lam2": 10,
+   "lll99": 36,
+   "schaetzung": 6.991819622530502e-05
+  },
+  "m-1": {
+   "gegeben": 176,
+   "gegeben_abgebrochen": false,
+   "groesse": 176,
+   "lam2": 2,
+   "lll99": 92,
+   "schaetzung": 8.602563787041643e-08
+  }
+ },
+ "randu": {
+  "3": {
+   "gegeben": 200,
+   "gegeben_abgebrochen": false,
+   "lam2": 118,
+   "lll99": 4,
+   "schaetzung": 0.0005519628880133155
+  },
+  "4": {
+   "gegeben": 2825,
+   "gegeben_abgebrochen": false,
+   "lam2": 116,
+   "lll99": 6,
+   "schaetzung": 0.0012669839735256405
+  },
+  "5": {
+   "gegeben": 36215,
+   "gegeben_abgebrochen": false,
+   "lam2": 116,
+   "lll99": 11,
+   "schaetzung": 0.007402959907802345
+  },
+  "6": {
+   "gegeben": 200001,
+   "gegeben_abgebrochen": true,
+   "lam2": 116,
+   "lll99": 16,
+   "schaetzung": 0.022163867907611413
+  }
+ }
+}

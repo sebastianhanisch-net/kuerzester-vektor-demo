@@ -1,0 +1,8 @@
+t=24 β=2: Reduktion plus Aufzählung Median 0.044 s (Wiederholungsspanne höchstens 0.030 s), davon Reduktion 0.022 s
+t=24 β=4: Reduktion plus Aufzählung Median 0.382 s (Wiederholungsspanne höchstens 0.061 s), davon Reduktion 0.373 s
+t=24 β=8: Reduktion plus Aufzählung Median 0.381 s (Wiederholungsspanne höchstens 0.061 s), davon Reduktion 0.365 s
+t=28 β=2: Reduktion plus Aufzählung Median 0.166 s (Wiederholungsspanne höchstens 0.120 s), davon Reduktion 0.025 s
+t=28 β=4: Reduktion plus Aufzählung Median 1.100 s (Wiederholungsspanne höchstens 0.507 s), davon Reduktion 1.010 s
+t=28 β=8: Reduktion plus Aufzählung Median 0.849 s (Wiederholungsspanne höchstens 0.461 s), davon Reduktion 0.773 s
+
+GESAMT: 0 Prüfungen, 0 Fehler (59 s)

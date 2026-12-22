@@ -1,0 +1,2830 @@
+{
+ "16": [
+  {
+   "a": 1735846723,
+   "bkz10_block": 1552,
+   "lam2": 20,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 20,
+     "knoten": 147,
+     "loes": 147
+    },
+    "gegeben": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "groesse": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 33,
+     "knoten": 196,
+     "loes": 209
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 20,
+     "knoten": 157,
+     "loes": 157,
+     "schaetzung": 160.31536455105427
+    }
+   },
+   "vert75": 250,
+   "vert99": 371
+  },
+  {
+   "a": 1554289034,
+   "bkz10_block": 791,
+   "lam2": 18,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 18,
+     "knoten": 83,
+     "loes": 83
+    },
+    "gegeben": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "groesse": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 53,
+     "knoten": 216,
+     "loes": 346
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 18,
+     "knoten": 94,
+     "loes": 94,
+     "schaetzung": 82.57143466138119
+    }
+   },
+   "vert75": 225,
+   "vert99": 480
+  },
+  {
+   "a": 327788585,
+   "bkz10_block": 1135,
+   "lam2": 23,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 23,
+     "knoten": 286,
+     "loes": 286
+    },
+    "gegeben": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "groesse": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 39,
+     "knoten": 456,
+     "loes": 518
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 24,
+     "knoten": 290,
+     "loes": 296,
+     "schaetzung": 268.36138861078035
+    }
+   },
+   "vert75": 253,
+   "vert99": 437
+  },
+  {
+   "a": 599264380,
+   "bkz10_block": 1209,
+   "lam2": 25,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 25,
+     "knoten": 465,
+     "loes": 465
+    },
+    "gegeben": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "groesse": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 25,
+     "knoten": 787,
+     "loes": 787
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 25,
+     "knoten": 447,
+     "loes": 447,
+     "schaetzung": 440.23801873724506
+    }
+   },
+   "vert75": 227,
+   "vert99": 402
+  },
+  {
+   "a": 549161329,
+   "bkz10_block": 1616,
+   "lam2": 21,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 21,
+     "knoten": 178,
+     "loes": 178
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 45,
+     "knoten": 358,
+     "loes": 481
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 23,
+     "knoten": 197,
+     "loes": 201,
+     "schaetzung": 186.0061551128502
+    }
+   },
+   "vert75": 235,
+   "vert99": 414
+  },
+  {
+   "a": 4778114,
+   "bkz10_block": 730,
+   "lam2": 23,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 23,
+     "knoten": 235,
+     "loes": 235
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 23,
+     "knoten": 315,
+     "loes": 315
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 23,
+     "knoten": 251,
+     "loes": 251,
+     "schaetzung": 221.5076215010677
+    }
+   },
+   "vert75": 219,
+   "vert99": 375
+  },
+  {
+   "a": 597911226,
+   "bkz10_block": 747,
+   "lam2": 21,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 21,
+     "knoten": 145,
+     "loes": 145
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 21,
+     "knoten": 456,
+     "loes": 456
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 21,
+     "knoten": 144,
+     "loes": 144,
+     "schaetzung": 152.77155874040315
+    }
+   },
+   "vert75": 209,
+   "vert99": 395
+  },
+  {
+   "a": 2036315639,
+   "bkz10_block": 981,
+   "lam2": 23,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 23,
+     "knoten": 264,
+     "loes": 264
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 28,
+     "knoten": 493,
+     "loes": 495
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 24,
+     "knoten": 290,
+     "loes": 292,
+     "schaetzung": 279.63941218452004
+    }
+   },
+   "vert75": 210,
+   "vert99": 400
+  },
+  {
+   "a": 1306458450,
+   "bkz10_block": 551,
+   "lam2": 17,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 17,
+     "knoten": 48,
+     "loes": 48
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 17,
+     "knoten": 121,
+     "loes": 121
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 17,
+     "knoten": 48,
+     "loes": 48,
+     "schaetzung": 54.06150039633086
+    }
+   },
+   "vert75": 278,
+   "vert99": 509
+  },
+  {
+   "a": 1685003479,
+   "bkz10_block": 556,
+   "lam2": 17,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 17,
+     "knoten": 61,
+     "loes": 61
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 17,
+     "knoten": 83,
+     "loes": 83
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 17,
+     "knoten": 61,
+     "loes": 61,
+     "schaetzung": 53.17836925674292
+    }
+   },
+   "vert75": 245,
+   "vert99": 441
+  },
+  {
+   "a": 1211231958,
+   "bkz10_block": 1058,
+   "lam2": 20,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 20,
+     "knoten": 142,
+     "loes": 142
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 30,
+     "knoten": 278,
+     "loes": 292
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 20,
+     "knoten": 147,
+     "loes": 147,
+     "schaetzung": 154.86219982796
+    }
+   },
+   "vert75": 255,
+   "vert99": 461
+  },
+  {
+   "a": 1229436520,
+   "bkz10_block": 709,
+   "lam2": 20,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 20,
+     "knoten": 128,
+     "loes": 128
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 22,
+     "knoten": 221,
+     "loes": 223
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 20,
+     "knoten": 126,
+     "loes": 126,
+     "schaetzung": 114.70777412510584
+    }
+   },
+   "vert75": 213,
+   "vert99": 367
+  },
+  {
+   "a": 1041366098,
+   "bkz10_block": 790,
+   "lam2": 20,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 20,
+     "knoten": 126,
+     "loes": 126
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 20,
+     "knoten": 205,
+     "loes": 205
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 20,
+     "knoten": 134,
+     "loes": 134,
+     "schaetzung": 120.84053695230122
+    }
+   },
+   "vert75": 239,
+   "vert99": 416
+  },
+  {
+   "a": 1382648989,
+   "bkz10_block": 1127,
+   "lam2": 19,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 19,
+     "knoten": 95,
+     "loes": 95
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 23,
+     "knoten": 177,
+     "loes": 210
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 23,
+     "knoten": 125,
+     "loes": 192,
+     "schaetzung": 111.10334787524077
+    }
+   },
+   "vert75": 253,
+   "vert99": 444
+  },
+  {
+   "a": 1130672872,
+   "bkz10_block": 883,
+   "lam2": 20,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 20,
+     "knoten": 146,
+     "loes": 146
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 20,
+     "knoten": 285,
+     "loes": 285
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 23,
+     "knoten": 142,
+     "loes": 191,
+     "schaetzung": 131.08889481887744
+    }
+   },
+   "vert75": 231,
+   "vert99": 467
+  },
+  {
+   "a": 1700191404,
+   "bkz10_block": 1028,
+   "lam2": 22,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 22,
+     "knoten": 212,
+     "loes": 212
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 28,
+     "knoten": 454,
+     "loes": 540
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 23,
+     "knoten": 253,
+     "loes": 263,
+     "schaetzung": 244.76885869090214
+    }
+   },
+   "vert75": 235,
+   "vert99": 445
+  },
+  {
+   "a": 851975995,
+   "bkz10_block": 769,
+   "lam2": 20,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 20,
+     "knoten": 122,
+     "loes": 122
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 23,
+     "knoten": 171,
+     "loes": 174
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 20,
+     "knoten": 179,
+     "loes": 179,
+     "schaetzung": 169.9001546140979
+    }
+   },
+   "vert75": 239,
+   "vert99": 403
+  },
+  {
+   "a": 863941995,
+   "bkz10_block": 745,
+   "lam2": 19,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 19,
+     "knoten": 91,
+     "loes": 91
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 19,
+     "knoten": 183,
+     "loes": 183
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 19,
+     "knoten": 137,
+     "loes": 137,
+     "schaetzung": 119.52524387172485
+    }
+   },
+   "vert75": 238,
+   "vert99": 538
+  },
+  {
+   "a": 2042505384,
+   "bkz10_block": 532,
+   "lam2": 17,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 17,
+     "knoten": 55,
+     "loes": 55
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 17,
+     "knoten": 61,
+     "loes": 61
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 17,
+     "knoten": 51,
+     "loes": 51,
+     "schaetzung": 49.04675863837753
+    }
+   },
+   "vert75": 282,
+   "vert99": 490
+  },
+  {
+   "a": 129715063,
+   "bkz10_block": 588,
+   "lam2": 19,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 19,
+     "knoten": 90,
+     "loes": 90
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 21,
+     "knoten": 135,
+     "loes": 141
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 19,
+     "knoten": 86,
+     "loes": 86,
+     "schaetzung": 75.90085192268687
+    }
+   },
+   "vert75": 224,
+   "vert99": 357
+  }
+ ],
+ "20": [
+  {
+   "a": 1735846723,
+   "bkz10_block": 1566,
+   "lam2": 15,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 15,
+     "knoten": 788,
+     "loes": 788
+    },
+    "gegeben": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "groesse": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 20,
+     "knoten": 1946,
+     "loes": 3066
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 15,
+     "knoten": 817,
+     "loes": 817,
+     "schaetzung": 813.3269762362326
+    }
+   },
+   "vert75": 315,
+   "vert99": 572
+  },
+  {
+   "a": 1554289034,
+   "bkz10_block": 1759,
+   "lam2": 12,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 12,
+     "knoten": 221,
+     "loes": 221
+    },
+    "gegeben": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "groesse": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 24,
+     "knoten": 2030,
+     "loes": 2107
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 13,
+     "knoten": 299,
+     "loes": 334,
+     "schaetzung": 282.3870039897663
+    }
+   },
+   "vert75": 268,
+   "vert99": 679
+  },
+  {
+   "a": 327788585,
+   "bkz10_block": 2162,
+   "lam2": 14,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 14,
+     "knoten": 549,
+     "loes": 549
+    },
+    "gegeben": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "groesse": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 39,
+     "knoten": 1619,
+     "loes": 1666
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 14,
+     "knoten": 660,
+     "loes": 660,
+     "schaetzung": 671.494016151768
+    }
+   },
+   "vert75": 319,
+   "vert99": 598
+  },
+  {
+   "a": 599264380,
+   "bkz10_block": 2298,
+   "lam2": 14,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 14,
+     "knoten": 602,
+     "loes": 602
+    },
+    "gegeben": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "groesse": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 25,
+     "knoten": 1637,
+     "loes": 1766
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 15,
+     "knoten": 925,
+     "loes": 996,
+     "schaetzung": 917.5887747575057
+    }
+   },
+   "vert75": 303,
+   "vert99": 609
+  },
+  {
+   "a": 549161329,
+   "bkz10_block": 1449,
+   "lam2": 12,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 12,
+     "knoten": 194,
+     "loes": 194
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 12,
+     "knoten": 805,
+     "loes": 805
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 12,
+     "knoten": 190,
+     "loes": 190,
+     "schaetzung": 185.09582453920265
+    }
+   },
+   "vert75": 319,
+   "vert99": 665
+  },
+  {
+   "a": 4778114,
+   "bkz10_block": 1097,
+   "lam2": 14,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 14,
+     "knoten": 452,
+     "loes": 452
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 23,
+     "knoten": 2687,
+     "loes": 3511
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 14,
+     "knoten": 541,
+     "loes": 541,
+     "schaetzung": 517.7586205144302
+    }
+   },
+   "vert75": 255,
+   "vert99": 597
+  },
+  {
+   "a": 597911226,
+   "bkz10_block": 2335,
+   "lam2": 15,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 15,
+     "knoten": 867,
+     "loes": 867
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 21,
+     "knoten": 2924,
+     "loes": 3507
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 18,
+     "knoten": 1043,
+     "loes": 1343,
+     "schaetzung": 1021.6105244444209
+    }
+   },
+   "vert75": 275,
+   "vert99": 587
+  },
+  {
+   "a": 2036315639,
+   "bkz10_block": 1993,
+   "lam2": 15,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 15,
+     "knoten": 676,
+     "loes": 676
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 28,
+     "knoten": 1815,
+     "loes": 1837
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 17,
+     "knoten": 1182,
+     "loes": 1186,
+     "schaetzung": 1172.2996473922008
+    }
+   },
+   "vert75": 288,
+   "vert99": 589
+  },
+  {
+   "a": 1306458450,
+   "bkz10_block": 2713,
+   "lam2": 17,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 17,
+     "knoten": 1782,
+     "loes": 1782
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 17,
+     "knoten": 3589,
+     "loes": 3589
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 17,
+     "knoten": 2627,
+     "loes": 2627,
+     "schaetzung": 2571.5262356407015
+    }
+   },
+   "vert75": 338,
+   "vert99": 692
+  },
+  {
+   "a": 1685003479,
+   "bkz10_block": 1056,
+   "lam2": 13,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 13,
+     "knoten": 284,
+     "loes": 284
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 17,
+     "knoten": 497,
+     "loes": 498
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 13,
+     "knoten": 299,
+     "loes": 299,
+     "schaetzung": 255.8948247409623
+    }
+   },
+   "vert75": 326,
+   "vert99": 612
+  },
+  {
+   "a": 1211231958,
+   "bkz10_block": 1442,
+   "lam2": 13,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 13,
+     "knoten": 372,
+     "loes": 372
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 16,
+     "knoten": 1539,
+     "loes": 1862
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 18,
+     "knoten": 669,
+     "loes": 763,
+     "schaetzung": 638.0080491488443
+    }
+   },
+   "vert75": 314,
+   "vert99": 653
+  },
+  {
+   "a": 1229436520,
+   "bkz10_block": 1301,
+   "lam2": 12,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 12,
+     "knoten": 232,
+     "loes": 232
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 22,
+     "knoten": 780,
+     "loes": 842
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 15,
+     "knoten": 330,
+     "loes": 378,
+     "schaetzung": 323.66712628484817
+    }
+   },
+   "vert75": 280,
+   "vert99": 538
+  }
+ ],
+ "24": [
+  {
+   "a": 1735846723,
+   "bkz10_block": 1918,
+   "lam2": 11,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 11,
+     "knoten": 2021,
+     "loes": 2021
+    },
+    "gegeben": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "groesse": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 20,
+     "knoten": 13861,
+     "loes": 15487
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 15,
+     "knoten": 2742,
+     "loes": 2769,
+     "schaetzung": 2783.07680545338
+    }
+   },
+   "vert75": 343,
+   "vert99": 719
+  },
+  {
+   "a": 1554289034,
+   "bkz10_block": 2457,
+   "lam2": 11,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 11,
+     "knoten": 1665,
+     "loes": 1665
+    },
+    "gegeben": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "groesse": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 24,
+     "knoten": 33517,
+     "loes": 34265
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 12,
+     "knoten": 1711,
+     "loes": 1726,
+     "schaetzung": 1690.123588645842
+    }
+   },
+   "vert75": 292,
+   "vert99": 924
+  },
+  {
+   "a": 327788585,
+   "bkz10_block": 3432,
+   "lam2": 10,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 11,
+     "knoten": 992,
+     "loes": 1070
+    },
+    "gegeben": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "groesse": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 39,
+     "knoten": 6720,
+     "loes": 12841
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 14,
+     "knoten": 1335,
+     "loes": 1587,
+     "schaetzung": 1304.849752872773
+    }
+   },
+   "vert75": 352,
+   "vert99": 810
+  },
+  {
+   "a": 599264380,
+   "bkz10_block": 4082,
+   "lam2": 11,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 11,
+     "knoten": 2186,
+     "loes": 2186
+    },
+    "gegeben": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "groesse": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 25,
+     "knoten": 18066,
+     "loes": 25117
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 11,
+     "knoten": 2264,
+     "loes": 2264,
+     "schaetzung": 2223.039747343912
+    }
+   },
+   "vert75": 325,
+   "vert99": 852
+  },
+  {
+   "a": 549161329,
+   "bkz10_block": 1684,
+   "lam2": 12,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 12,
+     "knoten": 2745,
+     "loes": 2745
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 12,
+     "knoten": 33176,
+     "loes": 33176
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 12,
+     "knoten": 2819,
+     "loes": 2819,
+     "schaetzung": 2760.261769596827
+    }
+   },
+   "vert75": 337,
+   "vert99": 870
+  },
+  {
+   "a": 4778114,
+   "bkz10_block": 7949,
+   "lam2": 12,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 12,
+     "knoten": 3393,
+     "loes": 3393
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 23,
+     "knoten": 42874,
+     "loes": 42937
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 12,
+     "knoten": 4505,
+     "loes": 4505,
+     "schaetzung": 4395.6772672117295
+    }
+   },
+   "vert75": 283,
+   "vert99": 778
+  },
+  {
+   "a": 597911226,
+   "bkz10_block": 4302,
+   "lam2": 11,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 11,
+     "knoten": 2369,
+     "loes": 2369
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 21,
+     "knoten": 27038,
+     "loes": 27615
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 11,
+     "knoten": 3035,
+     "loes": 3035,
+     "schaetzung": 3002.1166069250926
+    }
+   },
+   "vert75": 304,
+   "vert99": 785
+  },
+  {
+   "a": 2036315639,
+   "bkz10_block": 2843,
+   "lam2": 12,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 12,
+     "knoten": 3043,
+     "loes": 3043
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 28,
+     "knoten": 17148,
+     "loes": 17555
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 12,
+     "knoten": 4214,
+     "loes": 4214,
+     "schaetzung": 4251.00030213646
+    }
+   },
+   "vert75": 337,
+   "vert99": 849
+  },
+  {
+   "a": 1306458450,
+   "bkz10_block": 3800,
+   "lam2": 11,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 11,
+     "knoten": 1983,
+     "loes": 1983
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 17,
+     "knoten": 16280,
+     "loes": 17922
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 17,
+     "knoten": 3011,
+     "loes": 3059,
+     "schaetzung": 3023.0480779288578
+    }
+   },
+   "vert75": 357,
+   "vert99": 903
+  },
+  {
+   "a": 1685003479,
+   "bkz10_block": 2450,
+   "lam2": 11,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 11,
+     "knoten": 1625,
+     "loes": 1625
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 17,
+     "knoten": 8238,
+     "loes": 8307
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 11,
+     "knoten": 1931,
+     "loes": 1931,
+     "schaetzung": 1886.737110123785
+    }
+   },
+   "vert75": 350,
+   "vert99": 768
+  },
+  {
+   "a": 1211231958,
+   "bkz10_block": 1748,
+   "lam2": 10,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 10,
+     "knoten": 1116,
+     "loes": 1116
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 16,
+     "knoten": 4070,
+     "loes": 7968
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 10,
+     "knoten": 1112,
+     "loes": 1112,
+     "schaetzung": 1113.4990698305226
+    }
+   },
+   "vert75": 398,
+   "vert99": 1012
+  },
+  {
+   "a": 1229436520,
+   "bkz10_block": 1680,
+   "lam2": 11,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 11,
+     "knoten": 1699,
+     "loes": 1699
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 22,
+     "knoten": 14437,
+     "loes": 14801
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 11,
+     "knoten": 1834,
+     "loes": 1834,
+     "schaetzung": 1856.36509337402
+    }
+   },
+   "vert75": 318,
+   "vert99": 814
+  }
+ ],
+ "28": [
+  {
+   "a": 1735846723,
+   "bkz10_block": 4302,
+   "lam2": 10,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 10,
+     "knoten": 9888,
+     "loes": 9888
+    },
+    "gegeben": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "groesse": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 20,
+     "knoten": 175612,
+     "loes": 212103
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 10,
+     "knoten": 14486,
+     "loes": 14486,
+     "schaetzung": 14628.813260593812
+    }
+   },
+   "vert75": 356,
+   "vert99": 908
+  },
+  {
+   "a": 1554289034,
+   "bkz10_block": 5759,
+   "lam2": 11,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 11,
+     "knoten": 19390,
+     "loes": 19390
+    },
+    "gegeben": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "groesse": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 24,
+     "knoten": 810911,
+     "loes": 811659
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 12,
+     "knoten": 34294,
+     "loes": 34309,
+     "schaetzung": 34383.926974990376
+    }
+   },
+   "vert75": 297,
+   "vert99": 1022
+  },
+  {
+   "a": 327788585,
+   "bkz10_block": 5941,
+   "lam2": 10,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 10,
+     "knoten": 10610,
+     "loes": 10610
+    },
+    "gegeben": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "groesse": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 39,
+     "knoten": 131833,
+     "loes": 142909
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 11,
+     "knoten": 25401,
+     "loes": 26748,
+     "schaetzung": 25366.08044288081
+    }
+   },
+   "vert75": 361,
+   "vert99": 919
+  },
+  {
+   "a": 599264380,
+   "bkz10_block": 3763,
+   "lam2": 11,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 11,
+     "knoten": 25912,
+     "loes": 25912
+    },
+    "gegeben": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "groesse": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 25,
+     "knoten": 488539,
+     "loes": 495590
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 11,
+     "knoten": 31262,
+     "loes": 31262,
+     "schaetzung": 31355.774062951616
+    }
+   },
+   "vert75": 332,
+   "vert99": 973
+  },
+  {
+   "a": 549161329,
+   "bkz10_block": 5336,
+   "lam2": 11,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 12,
+     "knoten": 28955,
+     "loes": 29768
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 12,
+     "knoten": 478622,
+     "loes": 768516
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 12,
+     "knoten": 39472,
+     "loes": 42436,
+     "schaetzung": 39526.500629778
+    }
+   },
+   "vert75": 340,
+   "vert99": 945
+  },
+  {
+   "a": 4778114,
+   "bkz10_block": 11134,
+   "lam2": 11,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 11,
+     "knoten": 22248,
+     "loes": 22248
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 23,
+     "knoten": 551655,
+     "loes": 805847
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 12,
+     "knoten": 49873,
+     "loes": 55669,
+     "schaetzung": 49897.27129596689
+    }
+   },
+   "vert75": 292,
+   "vert99": 870
+  },
+  {
+   "a": 597911226,
+   "bkz10_block": 3589,
+   "lam2": 10,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 10,
+     "knoten": 13262,
+     "loes": 13262
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 21,
+     "knoten": 352623,
+     "loes": 357203
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 10,
+     "knoten": 15019,
+     "loes": 15019,
+     "schaetzung": 15119.693637826165
+    }
+   },
+   "vert75": 309,
+   "vert99": 997
+  },
+  {
+   "a": 2036315639,
+   "bkz10_block": 9914,
+   "lam2": 10,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 11,
+     "knoten": 11319,
+     "loes": 11862
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 28,
+     "knoten": 118430,
+     "loes": 166988
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 12,
+     "knoten": 21493,
+     "loes": 29625,
+     "schaetzung": 21334.448525442735
+    }
+   },
+   "vert75": 339,
+   "vert99": 947
+  }
+ ],
+ "4": [
+  {
+   "a": 1735846723,
+   "bkz10_block": 9,
+   "lam2": 4150,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 4150,
+     "knoten": 5,
+     "loes": 5
+    },
+    "gegeben": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "groesse": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 4150,
+     "knoten": 5,
+     "loes": 5
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 4150,
+     "knoten": 5,
+     "loes": 5,
+     "schaetzung": 0.17590075301488875
+    }
+   },
+   "vert75": 30,
+   "vert99": 30
+  },
+  {
+   "a": 1554289034,
+   "bkz10_block": 10,
+   "lam2": 24966,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 24966,
+     "knoten": 5,
+     "loes": 5
+    },
+    "gegeben": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "groesse": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 24966,
+     "knoten": 5,
+     "loes": 5
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 24966,
+     "knoten": 5,
+     "loes": 5,
+     "schaetzung": 2.6344959363009144
+    }
+   },
+   "vert75": 31,
+   "vert99": 36
+  },
+  {
+   "a": 327788585,
+   "bkz10_block": 10,
+   "lam2": 37773,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 37773,
+     "knoten": 5,
+     "loes": 5
+    },
+    "gegeben": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "groesse": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 44879,
+     "knoten": 7,
+     "loes": 8
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 37773,
+     "knoten": 5,
+     "loes": 5,
+     "schaetzung": 4.904248192378464
+    }
+   },
+   "vert75": 26,
+   "vert99": 29
+  },
+  {
+   "a": 599264380,
+   "bkz10_block": 10,
+   "lam2": 20489,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 20489,
+     "knoten": 5,
+     "loes": 5
+    },
+    "gegeben": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "groesse": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 20489,
+     "knoten": 5,
+     "loes": 5
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 20489,
+     "knoten": 5,
+     "loes": 5,
+     "schaetzung": 1.9276563725454323
+    }
+   },
+   "vert75": 31,
+   "vert99": 33
+  },
+  {
+   "a": 549161329,
+   "bkz10_block": 9,
+   "lam2": 11547,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 11547,
+     "knoten": 5,
+     "loes": 5
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 11547,
+     "knoten": 5,
+     "loes": 5
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 11547,
+     "knoten": 5,
+     "loes": 5,
+     "schaetzung": 0.8888142354976747
+    }
+   },
+   "vert75": 24,
+   "vert99": 27
+  },
+  {
+   "a": 4778114,
+   "bkz10_block": 9,
+   "lam2": 9300,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 9300,
+     "knoten": 5,
+     "loes": 5
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 9300,
+     "knoten": 5,
+     "loes": 5
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 9300,
+     "knoten": 5,
+     "loes": 5,
+     "schaetzung": 0.4586220754791569
+    }
+   },
+   "vert75": 21,
+   "vert99": 21
+  },
+  {
+   "a": 597911226,
+   "bkz10_block": 9,
+   "lam2": 9724,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 9724,
+     "knoten": 5,
+     "loes": 5
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 9724,
+     "knoten": 5,
+     "loes": 5
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 9724,
+     "knoten": 5,
+     "loes": 5,
+     "schaetzung": 0.6599187787265133
+    }
+   },
+   "vert75": 30,
+   "vert99": 30
+  },
+  {
+   "a": 2036315639,
+   "bkz10_block": 9,
+   "lam2": 41383,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 41383,
+     "knoten": 5,
+     "loes": 5
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 41383,
+     "knoten": 5,
+     "loes": 5
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 41383,
+     "knoten": 5,
+     "loes": 5,
+     "schaetzung": 5.818855465825946
+    }
+   },
+   "vert75": 25,
+   "vert99": 25
+  },
+  {
+   "a": 1306458450,
+   "bkz10_block": 10,
+   "lam2": 33198,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 33198,
+     "knoten": 6,
+     "loes": 6
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 33198,
+     "knoten": 6,
+     "loes": 6
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 33198,
+     "knoten": 6,
+     "loes": 6,
+     "schaetzung": 3.6465461055301995
+    }
+   },
+   "vert75": 32,
+   "vert99": 32
+  },
+  {
+   "a": 1685003479,
+   "bkz10_block": 10,
+   "lam2": 35933,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 35933,
+     "knoten": 6,
+     "loes": 6
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 36866,
+     "knoten": 6,
+     "loes": 7
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 35933,
+     "knoten": 6,
+     "loes": 6,
+     "schaetzung": 4.291019282451343
+    }
+   },
+   "vert75": 30,
+   "vert99": 31
+  },
+  {
+   "a": 1211231958,
+   "bkz10_block": 10,
+   "lam2": 14490,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 14490,
+     "knoten": 6,
+     "loes": 6
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 16678,
+     "knoten": 6,
+     "loes": 7
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 14490,
+     "knoten": 6,
+     "loes": 6,
+     "schaetzung": 0.7906514743792011
+    }
+   },
+   "vert75": 22,
+   "vert99": 23
+  },
+  {
+   "a": 1229436520,
+   "bkz10_block": 9,
+   "lam2": 15409,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 15409,
+     "knoten": 5,
+     "loes": 5
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 16210,
+     "knoten": 7,
+     "loes": 8
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 15409,
+     "knoten": 5,
+     "loes": 5,
+     "schaetzung": 0.8050525546946291
+    }
+   },
+   "vert75": 22,
+   "vert99": 25
+  },
+  {
+   "a": 1041366098,
+   "bkz10_block": 9,
+   "lam2": 25617,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 25617,
+     "knoten": 5,
+     "loes": 5
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 26101,
+     "knoten": 6,
+     "loes": 7
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 25617,
+     "knoten": 5,
+     "loes": 5,
+     "schaetzung": 2.282023829562285
+    }
+   },
+   "vert75": 27,
+   "vert99": 32
+  },
+  {
+   "a": 1382648989,
+   "bkz10_block": 9,
+   "lam2": 17761,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 17761,
+     "knoten": 5,
+     "loes": 5
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 17761,
+     "knoten": 5,
+     "loes": 5
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 17761,
+     "knoten": 5,
+     "loes": 5,
+     "schaetzung": 1.1894474036413187
+    }
+   },
+   "vert75": 22,
+   "vert99": 23
+  },
+  {
+   "a": 1130672872,
+   "bkz10_block": 9,
+   "lam2": 12142,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 12142,
+     "knoten": 5,
+     "loes": 5
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 12142,
+     "knoten": 5,
+     "loes": 5
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 12142,
+     "knoten": 5,
+     "loes": 5,
+     "schaetzung": 0.7494387115094987
+    }
+   },
+   "vert75": 26,
+   "vert99": 28
+  },
+  {
+   "a": 1700191404,
+   "bkz10_block": 9,
+   "lam2": 10148,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 10148,
+     "knoten": 5,
+     "loes": 5
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 10148,
+     "knoten": 5,
+     "loes": 5
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 10148,
+     "knoten": 5,
+     "loes": 5,
+     "schaetzung": 0.5401994129838948
+    }
+   },
+   "vert75": 18,
+   "vert99": 20
+  },
+  {
+   "a": 851975995,
+   "bkz10_block": 10,
+   "lam2": 44506,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 44506,
+     "knoten": 6,
+     "loes": 6
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 56385,
+     "knoten": 6,
+     "loes": 7
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 44506,
+     "knoten": 6,
+     "loes": 6,
+     "schaetzung": 6.528351873255135
+    }
+   },
+   "vert75": 38,
+   "vert99": 39
+  },
+  {
+   "a": 863941995,
+   "bkz10_block": 10,
+   "lam2": 19167,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 19167,
+     "knoten": 5,
+     "loes": 5
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 19167,
+     "knoten": 5,
+     "loes": 5
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 19167,
+     "knoten": 5,
+     "loes": 5,
+     "schaetzung": 1.618070394386832
+    }
+   },
+   "vert75": 30,
+   "vert99": 30
+  },
+  {
+   "a": 2042505384,
+   "bkz10_block": 9,
+   "lam2": 37892,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 37892,
+     "knoten": 5,
+     "loes": 5
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 48026,
+     "knoten": 6,
+     "loes": 7
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 37892,
+     "knoten": 5,
+     "loes": 5,
+     "schaetzung": 5.093566666854369
+    }
+   },
+   "vert75": 29,
+   "vert99": 31
+  },
+  {
+   "a": 129715063,
+   "bkz10_block": 10,
+   "lam2": 27113,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 27113,
+     "knoten": 6,
+     "loes": 6
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 29771,
+     "knoten": 6,
+     "loes": 7
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 27113,
+     "knoten": 6,
+     "loes": 6,
+     "schaetzung": 2.392166997174113
+    }
+   },
+   "vert75": 24,
+   "vert99": 25
+  }
+ ],
+ "8": [
+  {
+   "a": 1735846723,
+   "bkz10_block": 38,
+   "lam2": 177,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 177,
+     "knoten": 10,
+     "loes": 10
+    },
+    "gegeben": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "groesse": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 177,
+     "knoten": 11,
+     "loes": 11
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 177,
+     "knoten": 10,
+     "loes": 10,
+     "schaetzung": 9.118272321473114
+    }
+   },
+   "vert75": 92,
+   "vert99": 109
+  },
+  {
+   "a": 1554289034,
+   "bkz10_block": 38,
+   "lam2": 130,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 130,
+     "knoten": 10,
+     "loes": 10
+    },
+    "gegeben": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "groesse": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 130,
+     "knoten": 10,
+     "loes": 10
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 130,
+     "knoten": 10,
+     "loes": 10,
+     "schaetzung": 3.072465145169955
+    }
+   },
+   "vert75": 83,
+   "vert99": 108
+  },
+  {
+   "a": 327788585,
+   "bkz10_block": 39,
+   "lam2": 140,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 140,
+     "knoten": 9,
+     "loes": 9
+    },
+    "gegeben": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "groesse": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 140,
+     "knoten": 9,
+     "loes": 9
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 140,
+     "knoten": 9,
+     "loes": 9,
+     "schaetzung": 4.922206151773481
+    }
+   },
+   "vert75": 110,
+   "vert99": 122
+  },
+  {
+   "a": 599264380,
+   "bkz10_block": 79,
+   "lam2": 151,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 151,
+     "knoten": 11,
+     "loes": 11
+    },
+    "gegeben": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "groesse": {
+     "abgebrochen": true,
+     "b1_2": 4611686014132420609,
+     "knoten": 200001
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 151,
+     "knoten": 11,
+     "loes": 11
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 151,
+     "knoten": 11,
+     "loes": 11,
+     "schaetzung": 5.607890816501056
+    }
+   },
+   "vert75": 85,
+   "vert99": 97
+  },
+  {
+   "a": 549161329,
+   "bkz10_block": 42,
+   "lam2": 135,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 135,
+     "knoten": 9,
+     "loes": 9
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 240,
+     "knoten": 11,
+     "loes": 14
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 135,
+     "knoten": 9,
+     "loes": 9,
+     "schaetzung": 4.373004479380584
+    }
+   },
+   "vert75": 100,
+   "vert99": 132
+  },
+  {
+   "a": 4778114,
+   "bkz10_block": 42,
+   "lam2": 125,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 125,
+     "knoten": 9,
+     "loes": 9
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 125,
+     "knoten": 9,
+     "loes": 9
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 125,
+     "knoten": 9,
+     "loes": 9,
+     "schaetzung": 4.427553750172598
+    }
+   },
+   "vert75": 78,
+   "vert99": 99
+  },
+  {
+   "a": 597911226,
+   "bkz10_block": 103,
+   "lam2": 196,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 196,
+     "knoten": 12,
+     "loes": 12
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 245,
+     "knoten": 18,
+     "loes": 24
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 201,
+     "knoten": 18,
+     "loes": 19,
+     "schaetzung": 11.41793778316048
+    }
+   },
+   "vert75": 80,
+   "vert99": 88
+  },
+  {
+   "a": 2036315639,
+   "bkz10_block": 38,
+   "lam2": 60,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 60,
+     "knoten": 11,
+     "loes": 11
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 60,
+     "knoten": 11,
+     "loes": 11
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 60,
+     "knoten": 11,
+     "loes": 11,
+     "schaetzung": 0.8043100779422162
+    }
+   },
+   "vert75": 79,
+   "vert99": 90
+  },
+  {
+   "a": 1306458450,
+   "bkz10_block": 109,
+   "lam2": 155,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 155,
+     "knoten": 9,
+     "loes": 9
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 155,
+     "knoten": 9,
+     "loes": 9
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 155,
+     "knoten": 9,
+     "loes": 9,
+     "schaetzung": 6.909915182769001
+    }
+   },
+   "vert75": 87,
+   "vert99": 108
+  },
+  {
+   "a": 1685003479,
+   "bkz10_block": 124,
+   "lam2": 229,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 229,
+     "knoten": 16,
+     "loes": 16
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 410,
+     "knoten": 25,
+     "loes": 29
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 232,
+     "knoten": 17,
+     "loes": 18,
+     "schaetzung": 21.17488351091529
+    }
+   },
+   "vert75": 87,
+   "vert99": 116
+  },
+  {
+   "a": 1211231958,
+   "bkz10_block": 39,
+   "lam2": 145,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 145,
+     "knoten": 9,
+     "loes": 9
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 145,
+     "knoten": 9,
+     "loes": 9
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 145,
+     "knoten": 9,
+     "loes": 9,
+     "schaetzung": 5.584924453556327
+    }
+   },
+   "vert75": 97,
+   "vert99": 126
+  },
+  {
+   "a": 1229436520,
+   "bkz10_block": 44,
+   "lam2": 126,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 126,
+     "knoten": 9,
+     "loes": 9
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 371,
+     "knoten": 12,
+     "loes": 18
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 126,
+     "knoten": 9,
+     "loes": 9,
+     "schaetzung": 4.044419563333076
+    }
+   },
+   "vert75": 78,
+   "vert99": 93
+  },
+  {
+   "a": 1041366098,
+   "bkz10_block": 40,
+   "lam2": 117,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 117,
+     "knoten": 9,
+     "loes": 9
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 117,
+     "knoten": 9,
+     "loes": 9
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 117,
+     "knoten": 9,
+     "loes": 9,
+     "schaetzung": 3.52439331167402
+    }
+   },
+   "vert75": 78,
+   "vert99": 94
+  },
+  {
+   "a": 1382648989,
+   "bkz10_block": 47,
+   "lam2": 231,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 231,
+     "knoten": 19,
+     "loes": 19
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 252,
+     "knoten": 21,
+     "loes": 24
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 231,
+     "knoten": 19,
+     "loes": 19,
+     "schaetzung": 19.714323666102985
+    }
+   },
+   "vert75": 81,
+   "vert99": 109
+  },
+  {
+   "a": 1130672872,
+   "bkz10_block": 35,
+   "lam2": 96,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 96,
+     "knoten": 9,
+     "loes": 9
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 96,
+     "knoten": 9,
+     "loes": 9
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 96,
+     "knoten": 9,
+     "loes": 9,
+     "schaetzung": 1.9334551689678972
+    }
+   },
+   "vert75": 83,
+   "vert99": 92
+  },
+  {
+   "a": 1700191404,
+   "bkz10_block": 41,
+   "lam2": 183,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 183,
+     "knoten": 9,
+     "loes": 9
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 212,
+     "knoten": 14,
+     "loes": 18
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 183,
+     "knoten": 9,
+     "loes": 9,
+     "schaetzung": 10.430627911675945
+    }
+   },
+   "vert75": 82,
+   "vert99": 107
+  },
+  {
+   "a": 851975995,
+   "bkz10_block": 39,
+   "lam2": 82,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 82,
+     "knoten": 9,
+     "loes": 9
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 82,
+     "knoten": 9,
+     "loes": 9
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 82,
+     "knoten": 9,
+     "loes": 9,
+     "schaetzung": 0.9802569362699268
+    }
+   },
+   "vert75": 94,
+   "vert99": 119
+  },
+  {
+   "a": 863941995,
+   "bkz10_block": 48,
+   "lam2": 222,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 222,
+     "knoten": 16,
+     "loes": 16
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 354,
+     "knoten": 28,
+     "loes": 38
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 222,
+     "knoten": 16,
+     "loes": 16,
+     "schaetzung": 17.511255954892057
+    }
+   },
+   "vert75": 95,
+   "vert99": 134
+  },
+  {
+   "a": 2042505384,
+   "bkz10_block": 110,
+   "lam2": 174,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 174,
+     "knoten": 9,
+     "loes": 9
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 174,
+     "knoten": 11,
+     "loes": 11
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 174,
+     "knoten": 9,
+     "loes": 9,
+     "schaetzung": 10.373044603786107
+    }
+   },
+   "vert75": 97,
+   "vert99": 129
+  },
+  {
+   "a": 129715063,
+   "bkz10_block": 40,
+   "lam2": 167,
+   "stufen": {
+    "bkz10": {
+     "abgebrochen": false,
+     "b1_2": 167,
+     "knoten": 9,
+     "loes": 9
+    },
+    "lll75": {
+     "abgebrochen": false,
+     "b1_2": 209,
+     "knoten": 17,
+     "loes": 24
+    },
+    "lll99": {
+     "abgebrochen": false,
+     "b1_2": 167,
+     "knoten": 9,
+     "loes": 9,
+     "schaetzung": 7.733652752380007
+    }
+   },
+   "vert75": 75,
+   "vert99": 95
+  }
+ ]
+}

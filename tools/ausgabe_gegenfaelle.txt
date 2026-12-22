@@ -1,0 +1,9 @@
+RANDU t=3: lam2=118 gegeben 200 lll99 4 Schätzung 0.00055196
+RANDU t=4: lam2=116 gegeben 2825 lll99 6 Schätzung 0.001267
+RANDU t=5: lam2=116 gegeben 36215 lll99 11 Schätzung 0.007403
+RANDU t=6: lam2=116 gegeben 200001+ lll99 16 Schätzung 0.022164
+a=2 t=8: lam2=5 gegeben 1583 groesse 1583 lll99 36 Schätzung 3.9565e-06
+a=3 t=8: lam2=10 gegeben 12651 groesse 12651 lll99 36 Schätzung 6.9918e-05
+a=m-1 t=8: lam2=2 gegeben 176 groesse 176 lll99 92 Schätzung 8.6026e-08
+
+GESAMT: 7 Prüfungen, 0 Fehler (2 s)
